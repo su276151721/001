@@ -1,0 +1,16 @@
+{
+  "sites": [],
+  "lives": [
+    {
+      "name": "港澳台直播",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/su276151721/001/main/iptv/hk-mo-tw.m3u",
+      "playerType": 1,
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36"
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "doh": [],
+  "rules": []
+}
